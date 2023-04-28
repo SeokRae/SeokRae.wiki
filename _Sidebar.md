@@ -1,5 +1,5 @@
 - [main](https://github.com/SeokRae/SeokRae/wiki)
 - contents
- - [서론](https://github.com/SeokRae/SeokRae/wiki/Contents:-서론)
- - [본론](https://github.com/SeokRae/SeokRae/wiki/Contents:-본론)
- - [결론](https://github.com/SeokRae/SeokRae/wiki/Contents:-결론)
+ -- [서론](https://github.com/SeokRae/SeokRae/wiki/Contents:-서론)
+ -- [본론](https://github.com/SeokRae/SeokRae/wiki/Contents:-본론)
+ -- [결론](https://github.com/SeokRae/SeokRae/wiki/Contents:-결론)
