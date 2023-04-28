@@ -1,1 +1,1 @@
-- [main]()
+- [main](https://github.com/SeokRae/SeokRae/wiki)
